@@ -26,8 +26,7 @@ automation or applied computer vision.
 
 ## Toolbox
 
-`Python` · `C / C++` · `C#` · `MATLAB / Simulink` · `OpenCV` · `scikit-learn` · `YOLOv8` · `STM32 / ARM Cortex-M` ·
-`FreeRTOS` · `PLC (LAD/STL/SCL)` · `TIA Portal` · `KEPServerEX OPC` · `InduSoft / SCADA/HMI` · `Modbus` · `Linux` ·
+`Python` · `C / C++` · `C#` · `MATLAB / Simulink` · `OpenCV` · `scikit-learn` · `YOLOv8` · `STM32 / ARM Cortex-M` · `PLC (LAD/STL/SCL)` · `TIA Portal` · `KEPServerEX OPC` · `InduSoft / SCADA/HMI` · `Modbus` · `Linux` ·
 `Git` · `LaTeX`
 
 ## Education
